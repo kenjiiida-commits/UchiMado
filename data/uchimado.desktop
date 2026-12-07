@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=UchiMado
+Name[ja]=うち窓
+Comment=Fun typing practice
+Comment[ja]=楽しく上達するタイピング練習
+Exec=uchimado
+Icon=uchimado
+Terminal=false
+Categories=Education;Utility;
+Keywords=typing;keyboard;romaji;タイピング;ブラインドタッチ;練習;
